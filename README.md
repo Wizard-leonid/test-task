@@ -3,15 +3,7 @@
 Простое веб-приложение с nginx в качестве reverse proxy, развернутое в Docker-контейнерах.
 
 ## Структура проекта
-test_task/
-    backend/
-        Dockerfile
-        app.py
-    nginx/
-        nginx.conf
-    docker-compose.yml
-    README.md
-
+```
 test_task/
 ├── backend/
 │ ├── Dockerfile
@@ -20,7 +12,7 @@ test_task/
 │ └── nginx.conf
 ├── docker-compose.yml
 └── README.md
-
+```
 ## Как запустить проект
 
 ### Требования
